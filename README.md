@@ -4,6 +4,8 @@ Turns Figma article designs into small, real-text PDFs. Paste a Figma frame or
 Section URL into the web UI, get back a compressed PDF with selectable,
 searchable text and properly embedded images — no plugin required.
 
+Live at: https://gogo-fig-to-pdf.onrender.com
+
 ## Why this exists
 
 Figma's native PDF export (and most Figma PDF-export plugins) flatten every
