@@ -1,0 +1,15 @@
+{
+  "name": "gogo-fig-to-pdf",
+  "version": "1.0.0",
+  "description": "Generate compressed, real-text PDFs from Figma article designs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "puppeteer": "^22.12.1"
+  }
+}
